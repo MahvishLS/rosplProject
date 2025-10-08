@@ -1,48 +1,42 @@
-**CredAdvisor** is a professional **Credit Card Recommendation System** that suggests the best credit cards for users based on their age, income, desired benefits, and maximum annual fee. The system uses **natural language processing** and **cosine similarity** to match user requirements with card features.
+**CredAdvisor** is a professional **Credit Card Recommendation System** designed to help users find the most suitable credit cards based on their **age, income, desired benefits, and annual fee preferences**. The system leverages **natural language processing** and **machine learning techniques** to intelligently match user requirements with card features from a dataset.
 
+---
 
 ## Features
 
-- Recommends **top 2 credit cards** from a dataset based on user profile.
-- Allows filtering based on:
-  - Age eligibility
-  - Monthly income
-  - Maximum annual fee
-  - Desired card benefits (cashback, lounge access, etc.)
-- Uses **TF-IDF vectorization** and **cosine similarity** to match requirements.
-- Computes **coverage scores** to ensure user requirements are well-met.
+- **Top Card Recommendations:** Suggests the **best 2 credit cards** tailored to user requirements.
+- **Eligibility Filtering:** Automatically checks age and income eligibility for each card.
+- **Customizable Preferences:** Users can filter cards based on benefits such as cashback, lounge access, and more.
+- **Annual Fee Consideration:** Filters out cards exceeding the user's specified maximum annual fee.
+- **Smart Matching Algorithm:** Combines **TF-IDF vectorization**, **cosine similarity**, and **coverage scores** to provide accurate recommendations.
+- **Modular Design for Collaboration:** 
+  - `text_utils.py` — text normalization and helper functions  
+  - `data_utils.py` — data loading and preprocessing  
+  - `recommender.py` — scoring, eligibility checks, and recommendation logic  
+  - `app.py` — Streamlit user interface  
 
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/<your-username>/rosplProject.git
-cd rosplProject
-
-python -m venv venv
-source venv/bin/activate      # Linux/macOS
-venv\Scripts\activate         # Windows
-
-pip install -r requirements.txt
-
-Usage
-
-Make sure CreditCardsData.csv is in the same directory as the Python files.
-
-Run the Streamlit app:
-streamlit run app.py
-
-Enter user details:
-Age
-Monthly income
-Maximum annual fee
-Desired benefits 
-
-Click "Show Recommendations" to get the top recommended credit cards.
+---
 
 ## Screenshots
 
-<img width="1076" height="798" alt="image" src="https://github.com/user-attachments/assets/c23df968-c2df-4d85-a924-1e4609699245" />
+<img width="1076" height="798" alt="image" src="https://github.com/user-attachments/assets/c031199d-f281-4246-9a45-2500f4bc2b57" />
 
+---
 
+## How It Works (Brief)
+
+1. **Data Processing:** Loads and normalizes card eligibility and benefits from `CreditCardsData.csv`.
+2. **Requirement Matching:** User requirements are converted into TF-IDF vectors and compared with card descriptions using cosine similarity.
+3. **Coverage Scoring:** Measures how well each card meets the user’s benefit requirements.
+4. **Score Adjustment:** Scores are adjusted based on eligibility, fees, and coverage.
+5. **Top Recommendations:** Returns the **two best cards** while avoiding duplicates from the same bank.
+
+---
+
+## Technologies Used
+
+- Python 3.x  
+- Streamlit for frontend interface  
+- Pandas & NumPy for data handling  
+- scikit-learn for TF-IDF vectorization and similarity calculations  
+- Regex for text parsing and eligibility extraction  
