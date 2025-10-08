@@ -26,7 +26,7 @@ venv\Scripts\activate         # Windows
 
 pip install -r requirements.txt
 
-**Usage**
+Usage
 
 Make sure CreditCardsData.csv is in the same directory as the Python files.
 
@@ -40,3 +40,9 @@ Maximum annual fee
 Desired benefits 
 
 Click "Show Recommendations" to get the top recommended credit cards.
+
+## Screenshots
+
+<img width="1076" height="798" alt="image" src="https://github.com/user-attachments/assets/c23df968-c2df-4d85-a924-1e4609699245" />
+
+
