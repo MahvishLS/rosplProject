@@ -3,7 +3,7 @@ import re
 import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 from text_utils import extract_age_range, normalize_text_for_matching
-from data_utils import load_data
+from data_utils import load_data 
 
 def eligibility_matches_user(elig_text, user_age, user_salary):
     min_age, max_age = extract_age_range(elig_text)
