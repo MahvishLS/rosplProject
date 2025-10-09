@@ -39,12 +39,12 @@
 
 ## Technologies Used
 
-Python 3.x — Core programming language
-Streamlit — Interactive web app interface
-scikit-learn — TF-IDF and similarity computation
-Pandas / NumPy — Data management and processing
-Regex & String Processing — Eligibility rule extraction
-Custom CSS — Enhanced visuals and styling for Streamlit UI
+1. **Python 3.x:** Core programming language.  
+2. **Streamlit:** Interactive web app interface.  
+3. **scikit-learn:** TF-IDF vectorization and similarity computation.  
+4. **Pandas / NumPy:** Data management and processing.  
+5. **Regex & String Processing:** Eligibility rule extraction.  
+6. **Custom CSS:** Enhanced visuals and styling for Streamlit UI.  
 
 ---
 
