@@ -21,7 +21,8 @@
 
 ## Screenshots
 
-<img width="1385" height="730" alt="image" src="https://github.com/user-attachments/assets/93d2cb0d-8572-48ad-b983-8c6e70984731" />
+<img width="1390" height="735" alt="image" src="https://github.com/user-attachments/assets/5ef194f9-5fc1-4954-9372-afd3fafd02a9" />
+
 <img width="1399" height="684" alt="image" src="https://github.com/user-attachments/assets/208f0c92-7a42-4539-8555-a91615b207bf" />
 <img width="1076" height="798" alt="image" src="https://github.com/user-attachments/assets/c031199d-f281-4246-9a45-2500f4bc2b57" />
 
