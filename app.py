@@ -1,6 +1,8 @@
 import streamlit as st
 from recommender import get_recommendations
 
+st.set_page_config(page_title="Credit Card Dashboard", page_icon="💳")
+
 st.title("💳 Credit Card Recommendation System")
 
 age = st.number_input('Enter your age:', min_value=0, max_value=120, value=25)
