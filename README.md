@@ -6,17 +6,16 @@
 
 ## Features
 
-- **Top Card Recommendations:** Suggests the **best 2 credit cards** tailored to user requirements.
-- **Eligibility Filtering:** Automatically checks age and income eligibility for each card.
-- **Customizable Preferences:** Users can filter cards based on benefits such as cashback, lounge access, and more.
-- **Annual Fee Consideration:** Filters out cards exceeding the user's specified maximum annual fee.
-- **Smart Matching Algorithm:** Combines **TF-IDF vectorization**, **cosine similarity**, and **coverage scores** to provide accurate recommendations.
-- **Modular Design for Collaboration:** 
-  - `text_utils.py` — text normalization and helper functions  
-  - `data_utils.py` — data loading and preprocessing  
-  - `recommender.py` — scoring, eligibility checks, and recommendation logic  
-  - `app.py` — Streamlit user interface  
-
+Top Card Recommendations: Displays the best 2 credit cards matched to user inputs.
+Eligibility Verification: Automatically checks age and income eligibility before recommending cards.
+Custom Benefit Filtering: Search for cards with benefits such as cashback, travel perks, or lounge access.
+Annual Fee Filters: Excludes cards beyond the user’s specified annual fee.
+Smart Recommendation Engine: Uses TF-IDF vectorization, cosine similarity, and coverage scoring to calculate card relevance.
+Component-Based Structure:
+app.py — Streamlit UI with sidebar navigation and home layout
+recommender.py — Core recommendation engine
+data_utils.py — Handles data loading, preprocessing, and cleaning
+text_utils.py — Text normalization and NLP preprocessing functions
 ---
 
 ## Screenshots
@@ -40,8 +39,22 @@
 
 ## Technologies Used
 
-- Python 3.x  
-- Streamlit for frontend interface  
-- Pandas & NumPy for data handling  
-- scikit-learn for TF-IDF vectorization and similarity calculations  
-- Regex for text parsing and eligibility extraction  
+Python 3.x — Core programming language
+Streamlit — Interactive web app interface
+scikit-learn — TF-IDF and similarity computation
+Pandas / NumPy — Data management and processing
+Regex & String Processing — Eligibility rule extraction
+Custom CSS — Enhanced visuals and styling for Streamlit UI
+
+---
+
+## Run Locally
+Clone the repository:
+git clone https://github.com/your-username/CredAdvisor.git
+cd CredAdvisor
+
+Install dependencies:
+pip install -r requirements.txt
+
+Run the Streamlit app:
+streamlit run app.py
