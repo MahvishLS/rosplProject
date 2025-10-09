@@ -1,9 +1,7 @@
 import streamlit as st
 
-# Page config
 st.set_page_config(page_title="CredAdvisor", page_icon="💳", layout="wide")
 
-# --- Custom CSS for styling ---
 st.markdown("""
     <style>
     /* Hide Streamlit default menu and footer */
@@ -16,7 +14,89 @@ st.markdown("""
     }
 
     /* Headings */
+    h1 {
+        text-align: center;
+        color: #0A2647;
+        font-weight: 800;
+        font-size: 3rem;         /* Increased from 2.5rem */
+        margin-bottom: 1rem;
+    }
 
+    h2, .stHeader {
+        color: #144272;
+        font-size: 2.2rem;       /* Increased from 1.7rem */
+        margin-top: 1.8rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
+
+    /* Paragraph text */
+    p, .stMarkdown, .stWrite {
+        color: #334155;
+        font-size: 1.25rem;      /* Increased from 1.05rem */
+        line-height: 1.9;        /* More spacious */
+        text-align: justify;
+    }
+
+    /* Benefit card hover effect */
+    .benefit-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Benefit card image */
+    .benefit-card img {
+        border-radius: 12px;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    /* Benefit card titles */
+    .benefit-card h3 {
+        color: #0A2647;
+        font-size: 1.6rem;       /* Increased from 1.2rem */
+        margin-bottom: 10px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    /* Benefit card paragraph */
+    .benefit-card p {
+        font-size: 1.1rem;       /* Increased from 0.95rem */
+        color: #475569;
+        line-height: 1.6;
+    }
+
+    /* Button styling */
+    .stButton>button {
+        background-color: #0A2647;
+        color: white;
+        font-weight: 600;
+        border-radius: 12px;
+        padding: 0.8rem 1.6rem;   /* Slightly larger button */
+        font-size: 1.2rem;        /* Larger text */
+        transition: 0.3s;
+    }
+
+    .stButton>button:hover {
+        background-color: #205295;
+        transform: scale(1.05);
+    }
+
+        div.stButton > button:first-child {
+        background-color: #e4f5f7;
+        color: #ffffff !important; 
+        font-size: 18px;
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: bold;
+    }
+    div.stButton > button:first-child:hover {
+        background-color: #aad6ec;
+        color: white !important;
+    }
 """, unsafe_allow_html=True)
 
 # --- Main content ---
