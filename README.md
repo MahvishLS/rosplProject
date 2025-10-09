@@ -6,16 +6,16 @@
 
 ## Features
 
-Top Card Recommendations: Displays the best 2 credit cards matched to user inputs.
-Eligibility Verification: Automatically checks age and income eligibility before recommending cards.
-Custom Benefit Filtering: Search for cards with benefits such as cashback, travel perks, or lounge access.
-Annual Fee Filters: Excludes cards beyond the user’s specified annual fee.
-Smart Recommendation Engine: Uses TF-IDF vectorization, cosine similarity, and coverage scoring to calculate card relevance.
-Component-Based Structure:
-app.py — Streamlit UI with sidebar navigation and home layout
-recommender.py — Core recommendation engine
-data_utils.py — Handles data loading, preprocessing, and cleaning
-text_utils.py — Text normalization and NLP preprocessing functions
+1. **Top Card Recommendations:** Suggests the **best 2 credit cards** tailored to user requirements.  
+2. **Eligibility Filtering:** Automatically checks age and income eligibility for each card.  
+3. **Customizable Preferences:** Users can filter cards based on benefits such as cashback, lounge access, and more.  
+4. **Annual Fee Consideration:** Filters out cards exceeding the user's specified maximum annual fee.  
+5. **Smart Matching Algorithm:** Combines **TF-IDF vectorization**, **cosine similarity**, and **coverage scores** to provide accurate recommendations.  
+6. **Modular Design for Collaboration:**  
+   - `text_utils.py` — text normalization and helper functions  
+   - `data_utils.py` — data loading and preprocessing  
+   - `recommender.py` — scoring, eligibility checks, and recommendation logic  
+   - `app.py` — Streamlit user interface  
 ---
 
 ## Screenshots
