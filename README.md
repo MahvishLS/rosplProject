@@ -29,7 +29,7 @@
 
 ## How It Works (Brief)
 
-1. **Data Processing:** Loads and normalizes card eligibility and benefits from `CreditCardsData.csv`
+1. **Data Processing:** Loads and normalizes card eligibility and benefits from `CreditCardsData.csv`.
 2. **Requirement Matching:** User requirements are converted into TF-IDF vectors and compared with card descriptions using cosine similarity.
 3. **Coverage Scoring:** Measures how well each card meets the user’s benefit requirements.
 4. **Score Adjustment:** Scores are adjusted based on eligibility, fees, and coverage.
