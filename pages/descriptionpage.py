@@ -133,6 +133,17 @@ Our app ensures that you **maximize benefits** and **minimize costs** by finding
 
 st.markdown("---")
 
+# app features
+st.header("Key Features of CredAdvisor")
+st.write("""
+- 🧠 **AI-Powered Recommendations**: Personalized credit card suggestions based on spending habits.  
+- 💰 **Smart Comparison Tool**: Compare rewards, benefits, and annual fees side by side.  
+- 📊 **Credit Utilization Insights**: Track how your card usage impacts your score.  
+- 🔔 **Offers & Alerts**: Get notified about exclusive discounts and limited-time offers.  
+- 🛡️ **Data Security**: End-to-end encrypted user data and anonymous analysis.
+""")
+
+
 # how it works section
 st.header("How It Works")
 st.write("""
