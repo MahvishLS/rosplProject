@@ -97,6 +97,11 @@ st.markdown("""
         background-color: #aad6ec;
         color: white !important;
     }
+    .benefit-card img:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
 """, unsafe_allow_html=True)
 
 # --- Main content ---
@@ -162,6 +167,11 @@ with col3:
     with high-end cards designed for elite lifestyles.</p>
     """, unsafe_allow_html=True)
     st.markdown("</div>", unsafe_allow_html=True)
+
+st.markdown("""
+<p>Earn up to <b>5% cashback</b> on groceries and dining, plus exclusive reward points for online purchases.</p>
+""", unsafe_allow_html=True)
+
 
 # --- Button to go to main app ---
 st.markdown("<div style='text-align:center;'>", unsafe_allow_html=True)
