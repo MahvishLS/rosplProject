@@ -196,4 +196,14 @@ st.write("""
 > "The recommendations were spot-on. Saved a lot on fuel & dining." – <i>Arjun K.</i>  
 > "Clean, simple, and effective. Love the UI!" – <i>Sneha D.</i>
 """)
+# footer
+st.markdown("""
+---
+<div style="text-align:center; color: #475569;">
+    <p>© 2025 CredAdvisor | Built with ❤️ using Streamlit</p>
+    <p><a href="https://github.com/credadvisor" target="_blank">GitHub</a> | 
+    <a href="mailto:support@credadvisor.com">Contact Us</a></p>
+</div>
+""", unsafe_allow_html=True)
+
 
