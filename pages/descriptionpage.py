@@ -100,13 +100,26 @@ st.markdown("""
     .benefit-card img:hover {
     transform: scale(1.03);
     transition: 0.3s ease;
-}
+    }
+     section {
+        padding: 2rem;
+        border-radius: 12px;
+        margin-bottom: 2rem;
+    }
+    .section-alt {
+        background-color: #f1f5f9;
+    }
+    .section-primary {
+        background-color: #e2e8f0;
+    }
 
 """, unsafe_allow_html=True)
 
 # --- Main content ---
 st.title("💳 CredAdvisor")
+<div class="section-alt">
 st.header("Your smart partner for finding the perfect card.")
+</div>
 
 st.write("""
 The **Credit Card Companion App** helps users discover the best credit cards suited to their needs.  
