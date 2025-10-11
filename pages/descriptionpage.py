@@ -168,3 +168,12 @@ st.markdown("<div style='text-align:center;'>", unsafe_allow_html=True)
 if st.button("Recommendation Dashboard"):
     st.switch_page("app.py")
 st.markdown("</div>", unsafe_allow_html=True)
+
+# ----user feedback section------
+st.header("What Our Users Say")
+st.write("""
+> "I found a card that doubled my travel rewards within minutes!" – <i>Riya M.</i>  
+> "The recommendations were spot-on. Saved a lot on fuel & dining." – <i>Arjun K.</i>  
+> "Clean, simple, and effective. Love the UI!" – <i>Sneha D.</i>
+""")
+
