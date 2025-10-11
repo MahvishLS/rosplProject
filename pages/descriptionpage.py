@@ -133,6 +133,16 @@ Our app ensures that you **maximize benefits** and **minimize costs** by finding
 
 st.markdown("---")
 
+# how it works section
+st.header("How It Works")
+st.write("""
+1. **Sign Up** – Create your profile and share basic income/spending details.  
+2. **Get Recommendations** – Our model analyzes your preferences to suggest top cards.  
+3. **Compare & Apply** – Review shortlisted options and apply directly.  
+4. **Track & Optimize** – Monitor your card usage and maximize benefits.
+""")
+
+
 # --- Section 2: Benefits Grid ---
 st.header("Explore Benefits")
 
